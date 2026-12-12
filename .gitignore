@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+venv/
+# test files jo program ne banayi
+notes.txt
+test*.txt
